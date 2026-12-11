@@ -1,0 +1,65 @@
+Pictures in the label file: 200, with complete labels: 200
+Straight angle per person: person 1: 4.6 deg
+
+TILT  accuracy: 66.0%  (132 of 200)
+SMILE accuracy: 82.5%  (165 of 200)
+No face found in 17 pictures
+
+TILT confusion   (rows: your label, columns: the program)
+                left  straight     right   no face
+left              23         9         0        16
+straight          11        72        20         1
+right              1        10        37         0
+
+SMILE confusion   (rows: your label, columns: the program)
+                  no       yes   no face
+no                93         5        17
+yes               13        72         0
+
+Average tilt (degrees from straight) per label. Left should be negative, right positive:
+  left       -12.5 deg   (32 pictures)
+  straight    +0.1 deg   (103 pictures)
+  right       +8.1 deg   (48 pictures)
+
+Wrong pictures (86). Open them and look: bad light? turned head? wrong label?
+  frame_0017.jpg  no face found
+  frame_0031.jpg  tilt: label straight, program right (5.5 deg from straight)
+  frame_0035.jpg  tilt: label left, program straight (-0.4 deg from straight)
+  frame_0036.jpg  tilt: label left, program straight (2.5 deg from straight)
+  frame_0037.jpg  tilt: label left, program straight (1.0 deg from straight)
+  frame_0038.jpg  tilt: label left, program straight (3.3 deg from straight)
+  frame_0039.jpg  tilt: label left, program straight (0.9 deg from straight)
+  frame_0040.jpg  tilt: label left, program straight (-2.0 deg from straight)
+  frame_0041.jpg  no face found
+  frame_0042.jpg  no face found
+  frame_0043.jpg  no face found
+  frame_0044.jpg  no face found
+  frame_0045.jpg  no face found
+  frame_0046.jpg  no face found
+  frame_0047.jpg  no face found
+  frame_0048.jpg  no face found
+  frame_0049.jpg  no face found
+  frame_0050.jpg  no face found
+  frame_0051.jpg  no face found
+  frame_0052.jpg  no face found
+  frame_0053.jpg  no face found
+  frame_0054.jpg  no face found
+  frame_0055.jpg  no face found
+  frame_0056.jpg  no face found
+  frame_0059.jpg  tilt: label straight, program left (-17.0 deg from straight)
+  frame_0060.jpg  tilt: label straight, program left (-12.9 deg from straight)
+  frame_0061.jpg  tilt: label straight, program left (-16.3 deg from straight)
+  frame_0062.jpg  tilt: label straight, program left (-14.5 deg from straight)
+  frame_0063.jpg  tilt: label straight, program left (-14.1 deg from straight)
+  frame_0064.jpg  tilt: label straight, program left (-8.7 deg from straight)
+  frame_0065.jpg  tilt: label straight, program left (-4.4 deg from straight)
+  frame_0072.jpg  tilt: label right, program straight (-0.2 deg from straight)
+  frame_0073.jpg  tilt: label right, program straight (-0.2 deg from straight)
+  frame_0074.jpg  tilt: label right, program straight (-1.4 deg from straight)
+  frame_0075.jpg  tilt: label right, program straight (-2.3 deg from straight)
+  frame_0076.jpg  tilt: label right, program straight (-1.7 deg from straight)
+  frame_0077.jpg  tilt: label right, program straight (-0.5 deg from straight)
+  frame_0078.jpg  tilt: label right, program straight (3.6 deg from straight)
+  frame_0096.jpg  tilt: label straight, program right (4.3 deg from straight)
+  frame_0098.jpg  tilt: label straight, program right (4.2 deg from straight)
+  ... and 46 more

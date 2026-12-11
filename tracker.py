@@ -8,13 +8,9 @@ Every face comes back as 15 numbers:
   14    confidence score
 """
 import os
-
 import cv2
 import numpy as np
-
 from common import YUNET_PATH
-
-
 class FaceTracker:
     def __init__(self, det_width=480, score=0.85):
         if not os.path.exists(YUNET_PATH):

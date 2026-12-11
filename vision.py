@@ -6,14 +6,26 @@ Every camera frame:
   3. measure the head tilt from the eyes
   4. ask the expression network about the smile (only every 2nd frame, it is the slow part)
 The game just calls read(slot) and gets the newest numbers.
+
+STAY FAST: what runs how often, and why
+  - the game window runs at 60 frames per second and never waits for the camera.
+    The camera loop is a separate thread, so a slow network only slows the READINGS.
+  - the face detector (YuNet) runs on a 480 pixel wide picture, on every camera frame.
+    It must be every frame: the steering needs fresh eyes. A smaller picture is faster
+    but the eye points get too rough, so tracker.refine() searches again around each
+    face (a small crop) to get good eye points.
+  - the expression network is the slowest step. It runs only every 2nd camera frame
+    (smile_every=2). A smile lasts for a second or more, so this loses nothing, and the
+    smile is confirmed over several readings anyway (boost.py).
+  - steady versus quick: steering uses a light moving average (alpha 0.35), the smile
+    a stronger one plus confirmation. More smoothing = steadier but the car reacts later.
+    tests/latency.py prints the numbers for this trade-off from a real recording.
 """
 import os
 import threading
 import time
-
 import cv2
 import numpy as np
-
 from common import Reading
 from expression import SmileModel
 from steering import tilt_from_eyes
@@ -57,7 +69,7 @@ class Vision(threading.Thread):
         self.running = False
         self.join(timeout=1.0)               # let the loop finish before closing the camera
         self.cap.release()
-
+        
     def run(self):
         stamp = 0
         fps = self.cap.get(cv2.CAP_PROP_FPS) or 30.0
