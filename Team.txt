@@ -1,0 +1,14 @@
+Face Racer - Team split
+
+1. Face tracker | finds both faces and keeps left and right players apart | مروان عامر نبوي
+2. Steering | head tilt, the player's straight position, smoothing | حبيبه احمد طلعت
+3. Boost | the smile, smoothing, and when the boost fires | ساندي اشرف فاروق
+4. Game engine | the road, the cars, obstacles and collisions | وميض علاء الدين محمد
+5. Game design | levels, screens, sound and fair rules | ساره ماجد اسحق
+6. Power-ups | items on the road and what they do | ساره اميل علي
+7. Computer rival | a car that drives itself and races the players | ميرولا ميهاب
+8. Leaderboard | best times, kept between games | عمر طارق جلال
+9. Test lead | test videos, right answers, results | مصعب ياسر فاروق
+10. Report and risks | the report, limits, risks and consent | رشدي محمود رشدي
+
+10 parts / 10 team members

@@ -1,5 +1,4 @@
 """tracker.py: finds the faces and decides which one is player 1 and which is 2.
-
 It uses the YuNet face detector that comes with OpenCV (cv2.FaceDetectorYN).
 Every face comes back as 15 numbers:
   0-3   box: x, y, width, height
