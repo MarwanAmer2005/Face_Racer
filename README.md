@@ -34,6 +34,8 @@ Keys: SPACE start / again, C calibrate again, F3 debug (fps and camera speed), E
     python tests/test_core.py        rules: steering, boost, leaderboard, race
     python tests/vision_check.py     camera only: prints tilt and smile numbers live
     python tests/render_check.py     plays a whole game without a window, saves pictures
+    python tests/evaluate.py
+    python tests/test_set.py --camera
 
 ## Who owns what (the ten parts)
 
