@@ -1,4 +1,7 @@
-# Face Racer
+# Face Racer 
+
+## Python Version
+Python 3.13.3
 
 Two players sit in front of one webcam. Tilt your head to steer. Smile for a speed boost.
 First car over the line wins. A computer rival races too.

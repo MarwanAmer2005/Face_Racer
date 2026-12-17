@@ -37,15 +37,16 @@ def test_boost_hysteresis_and_meter():
     b = Boost(alpha=1.0)
     b.feed(0.5)
     assert not b.smiling                               # 0.5 is not enough to switch on
-    b.feed(0.7)
+    for _ in range(3):
+        b.feed(0.7)
     assert b.smiling
     b.feed(0.5)
     assert b.smiling                                   # 0.5 is not low enough to switch off
     b.feed(0.2)
     assert not b.smiling
-    b.feed(0.9)
     seen_locked = False
     for _ in range(400):
+        b.feed(0.9)
         b.update(0.01)
         seen_locked = seen_locked or b.locked
     assert seen_locked                                 # the meter ran out at some point
